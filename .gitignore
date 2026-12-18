@@ -1,0 +1,7 @@
+/benchmark/
+/convolution
+*.exp
+*.lib
+*.obj
+*.pdb
+.vs/
